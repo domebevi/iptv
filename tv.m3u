@@ -1,15 +1,15 @@
 #EXTM3U
-#EXTINF:-1 group-title="Principali",La7
+#EXTINF:-1,La7
 https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8
-#EXTINF:-1 group-title="Bambini",Super!
+#EXTINF:-1,Super!
 https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
-#EXTINF:-1 group-title="Musica",RTL 102.5
+#EXTINF:-1,RTL 102.5
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/chunklist_b2492000.m3u8
-#EXTINF:-1 group-title="Musica",Deejay TV
+#EXTINF:-1,Deejay TV
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
-#EXTINF:-1 group-title="Musica",Radio Italia TV
+#EXTINF:-1,Radio Italia TV
 https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
-#EXTINF:-1 group-title="Musica",RadioFreccia
+#EXTINF:-1,RadioFreccia
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/chunklist_b2492000.m3u8
-#EXTINF:-1 group-title="Musica",Radio ZETA
+#EXTINF:-1,Radio ZETA
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/chunklist_b2492000.m3u8
