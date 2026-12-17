@@ -5,21 +5,17 @@ http://icestreaming.rai.it/1.mp3
 https://icestreaming.rai.it/2.mp3
 #EXTINF:-1 group-title="Radio italiane",Rai Radio 3
 http://icestreaming.rai.it/3.mp3
-#EXTINF:-1 group-title="Radio italiane",Radio Deejay
-http://streamcdnb1-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/play1.m3u8
 #EXTINF:-1 group-title="Radio italiane",RTL 102.5
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_audio.m3u8
+https://streamingv2.shoutcast.com/rtl-1025
 #EXTINF:-1 group-title="Radio italiane",RDS
-https://stream.rds.radio/audio/rds.stream_aac64/chunklist.m3u8
+https://icstream.rds.radio/rds
 #EXTINF:-1 group-title="Radio italiane",Radio 105
 https://icecast.unitedradio.it/Radio105.mp3
-#EXTINF:-1 group-title="Radio italiane",Radio Italia
-https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/stream01/streamPlaylist.m3u8
 #EXTINF:-1 group-title="Radio italiane",Virgin Radio
 https://icy.unitedradio.it/Virgin.mp3
 #EXTINF:-1 group-title="Radio italiane",Radio Kiss Kiss
 http://ice07.fluidstream.net:8080/KissKiss.mp3
-#EXTINF:-1 group-title="Radio italiane",Radio Capital
-https://streamcdnr8-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapital/radiocapital/play1.m3u8
-#EXTINF:-1 group-title="Radio italiane",m2o
-https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2o/radiom2o/master_ma.m3u8
+#EXTINF:-1 group-title="Radio italiane",R101
+http://icecast.unitedradio.it/r101_mp3
+#EXTINF:-1 group-title="Radio italiane",Radio Monte Carlo
+http://icecast.unitedradio.it/RMC.mp3
