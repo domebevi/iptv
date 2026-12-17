@@ -1,4 +1,14 @@
 #EXTM3U
+#EXTINF:-1 group-title="TEST",1 RTL 1080p diretto
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/chunklist_b3256000.m3u8
+#EXTINF:-1 group-title="TEST",2 RTL 720p diretto
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/chunklist_b2492000.m3u8
+#EXTINF:-1 group-title="TEST",3 RTL 480p diretto
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/chunklist_b1128000.m3u8
+#EXTINF:-1 group-title="TEST",4 RTL 720p con indice
+https://raw.githubusercontent.com/domebevi/iptv/main/test/rtl720.m3u8
+#EXTINF:-1 group-title="TEST",5 TV 2000 540p diretto
+https://hls-live-tv2000.akamaized.net/hls/live/2028947/pu934tjb/hls_1_1500/chunklist.m3u8
 #EXTINF:-1 group-title="Principali",Rete 4
 https://live02-seg.msf.cdn.mediaset.net/live/ch-r4/r4-clr.isml/index.m3u8
 #EXTINF:-1 group-title="Principali",Canale 5
