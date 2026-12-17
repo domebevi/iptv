@@ -1,56 +1,12 @@
 #EXTM3U
-#EXTINF:-1 group-title="TEST",TV 2000 prova A
-https://hls-live-tv2000.akamaized.net/hls/live/2028947/pu934tjb/hls_1_3000/chunklist.m3u8
-#EXTINF:-1 group-title="TEST",TV 2000 prova B
-https://hls-live-tv2000.akamaized.net/hls/live/2028947/pu934tjb/hls_1_600/chunklist.m3u8
-#EXTINF:-1 group-title="Principali",Rete 4
-https://live02-seg.msf.cdn.mediaset.net/live/ch-r4/r4-clr.isml/r4-clr-audio_1=96000-video=2200000.m3u8
-#EXTINF:-1 group-title="Principali",Canale 5
-https://live02-seg.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/c5-clr-audio_1=96000-video=2200000.m3u8
-#EXTINF:-1 group-title="Principali",Italia 1
-https://live02-seg.msf.cdn.mediaset.net/live/ch-i1/i1-clr.isml/i1-clr-audio_1=96000-video=2200000.m3u8
 #EXTINF:-1 group-title="Principali",La7
 https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8
-#EXTINF:-1 group-title="Principali",Nove
-https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
-#EXTINF:-1 group-title="Principali",20 Mediaset
-https://live02-seg.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/lb-clr-audio_1=96000-video=2200000.m3u8
-#EXTINF:-1 group-title="Principali",TV 2000
-https://hls-live-tv2000.akamaized.net/hls/live/2028947/pu934tjb/hls_1_1500/chunklist.m3u8
-#EXTINF:-1 group-title="Film e serie",Iris
-https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/ki-clr-audio_1=96000-video=2200000.m3u8
-#EXTINF:-1 group-title="Film e serie",Cine34
-https://live02-seg.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/b6-clr-audio_1=96000-video=2200000.m3u8
-#EXTINF:-1 group-title="Film e serie",27 Twentyseven
-https://live02-seg.msf.cdn.mediaset.net/live/ch-ts/ts-clr.isml/ts-clr-audio_1=96000-video=2200000.m3u8
-#EXTINF:-1 group-title="Film e serie",Top Crime
-https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/lt-clr-audio_1=96000-video=2200000.m3u8
-#EXTINF:-1 group-title="Film e serie",Giallo
-https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8
-#EXTINF:-1 group-title="Film e serie",Italia 2
-https://live02-seg.msf.cdn.mediaset.net/live/ch-i2/i2-clr.isml/i2-clr-audio_1=96000-video=2200000.m3u8
-#EXTINF:-1 group-title="Film e serie",Mediaset Extra
-https://live02-seg.msf.cdn.mediaset.net/live/ch-kq/kq-clr.isml/kq-clr-audio_1=96000-video=2200000.m3u8
-#EXTINF:-1 group-title="Documentari e lifestyle",Focus
-https://live02-seg.msf.cdn.mediaset.net/live/ch-fu/fu-clr.isml/fu-clr-audio_1=96000-video=2200000.m3u8
-#EXTINF:-1 group-title="Documentari e lifestyle",Real Time
-https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
-#EXTINF:-1 group-title="Documentari e lifestyle",DMAX
-https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
-#EXTINF:-1 group-title="Documentari e lifestyle",Food Network
-https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
-#EXTINF:-1 group-title="Documentari e lifestyle",HGTV
-https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
-#EXTINF:-1 group-title="Bambini",Boing
-https://live02-seg.msf.cdn.mediaset.net/live/ch-kb/kb-clr.isml/kb-clr-audio_1=96000-video=2200000.m3u8
-#EXTINF:-1 group-title="Bambini",Cartoonito
-https://live02-seg.msf.cdn.mediaset.net/live/ch-la/la-clr.isml/la-clr-audio_1=96000-video=2200000.m3u8
+#EXTINF:-1 group-title="Intrattenimento",Il Testimone A
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/61fbd3f0733df400076c9a2d/master.m3u8?appName=web&appVersion=1.0&deviceDNT=1&deviceId=canali-iptv&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=1.0&sid=canali-iptv&serverSideAds=true
+#EXTINF:-1 group-title="Intrattenimento",Il Testimone B
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/61fbd3f0733df400076c9a2d/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 group-title="Bambini",Super!
 https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
-#EXTINF:-1 group-title="News e sport",TGCOM 24
-https://live02-seg.msf.cdn.mediaset.net/live/ch-kf/kf-clr.isml/kf-clr-audio_1=96000-video=2200000.m3u8
-#EXTINF:-1 group-title="News e sport",SuperTennis
-https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8
 #EXTINF:-1 group-title="Musica",RTL 102.5
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/chunklist_b2492000.m3u8
 #EXTINF:-1 group-title="Musica",Deejay TV
