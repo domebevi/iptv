@@ -1,49 +1,25 @@
 #EXTM3U
-#EXTINF:-1 group-title="Nazionali",Rai Radio 1
+#EXTINF:-1 group-title="Radio italiane",Rai Radio 1
 http://icestreaming.rai.it/1.mp3
-#EXTINF:-1 group-title="Nazionali",Rai Radio 2
+#EXTINF:-1 group-title="Radio italiane",Rai Radio 2
 https://icestreaming.rai.it/2.mp3
-#EXTINF:-1 group-title="Nazionali",Rai Radio 3
+#EXTINF:-1 group-title="Radio italiane",Rai Radio 3
 http://icestreaming.rai.it/3.mp3
-#EXTINF:-1 group-title="Nazionali",RTL 102.5
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_audio.m3u8
-#EXTINF:-1 group-title="Nazionali",RDS
-https://stream.rds.radio/audio/rds.stream_aac64/chunklist.m3u8
-#EXTINF:-1 group-title="Nazionali",Radio 105
-https://icecast.unitedradio.it/Radio105.mp3
-#EXTINF:-1 group-title="Nazionali",Radio Deejay
+#EXTINF:-1 group-title="Radio italiane",Radio Deejay
 http://streamcdnb1-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/play1.m3u8
-#EXTINF:-1 group-title="Nazionali",Radio Italia
+#EXTINF:-1 group-title="Radio italiane",RTL 102.5
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_audio.m3u8
+#EXTINF:-1 group-title="Radio italiane",RDS
+https://stream.rds.radio/audio/rds.stream_aac64/chunklist.m3u8
+#EXTINF:-1 group-title="Radio italiane",Radio 105
+https://icecast.unitedradio.it/Radio105.mp3
+#EXTINF:-1 group-title="Radio italiane",Radio Italia
 https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/stream01/streamPlaylist.m3u8
-#EXTINF:-1 group-title="Nazionali",R101
-http://icecast.unitedradio.it/r101
-#EXTINF:-1 group-title="Nazionali",Virgin Radio
+#EXTINF:-1 group-title="Radio italiane",Virgin Radio
 https://icy.unitedradio.it/Virgin.mp3
-#EXTINF:-1 group-title="Nazionali",Radio Kiss Kiss
+#EXTINF:-1 group-title="Radio italiane",Radio Kiss Kiss
 http://ice07.fluidstream.net:8080/KissKiss.mp3
-#EXTINF:-1 group-title="Nazionali",Radio Capital
-https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapital/radiocapital/master_ma.m3u8
-#EXTINF:-1 group-title="Nazionali",m2o
+#EXTINF:-1 group-title="Radio italiane",Radio Capital
+https://streamcdnr8-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapital/radiocapital/play1.m3u8
+#EXTINF:-1 group-title="Radio italiane",m2o
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2o/radiom2o/master_ma.m3u8
-#EXTINF:-1 group-title="Nazionali",Radio Monte Carlo
-http://icecast.unitedradio.it/RMC.mp3
-#EXTINF:-1 group-title="Nazionali",Radiofreccia
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_audio.m3u8
-#EXTINF:-1 group-title="Nazionali",Radio 24
-http://shoutcast2.radio24.it:8000/;
-#EXTINF:-1 group-title="Altre",Radio Subasio
-http://icy.unitedradio.it/Subasio.mp3
-#EXTINF:-1 group-title="Altre",Radio Piterpan
-http://wma01.fluidstream.net/piterpan
-#EXTINF:-1 group-title="Altre",Radio Birikina
-http://wma01.fluidstream.net/birikina
-#EXTINF:-1 group-title="Altre",Radio Company
-https://sphera.fluidstream.eu/company.aac
-#EXTINF:-1 group-title="Altre",Radio Norba
-http://onair20.xdevel.com:8348/;
-#EXTINF:-1 group-title="Altre",Radio Sportiva
-https://sportiva.inmystream.it/stream/sportiva
-#EXTINF:-1 group-title="Altre",Rai Isoradio
-http://icestreaming.rai.it/6.mp3
-#EXTINF:-1 group-title="Altre",Rai Radio Kids
-http://icestreaming.rai.it/11.mp3
